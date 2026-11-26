@@ -1,0 +1,10 @@
+# This repository is the public page for PDF-Okay: the README and its images, nothing else.
+# The app's source, tools, local.properties and the signing key (D:\PDF-OKAY-KEYSTORE, outside
+# this folder) stay on this PC and are never pushed.
+# APKs go up as GitHub *Releases* (see release/HOW-TO-UPDATE.md), not into the repo.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/readme/
