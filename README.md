@@ -22,13 +22,14 @@
 
 | Where will you use it? | Get it here |
 |---|---|
-| 📱 **Android phone or tablet** | [**PDF-Okay 1.0.0**](https://github.com/PrinceSanguan/PDF-OKAY/releases/latest): tap `PdfOkay-1.0.0.apk` under **Assets** |
+| 📱 **Android phone or tablet** | [**PDF-Okay 1.1.0**](https://github.com/PrinceSanguan/PDF-OKAY/releases/latest): tap `PdfOkay-1.1.0.apk` under **Assets** |
 
-> **Tagalog:** Buksan ang link sa **Chrome** (hindi sa loob ng Facebook o Messenger), i-tap ang `PdfOkay-1.0.0.apk`, tapos **Install**. Kapag sinabi ng phone na bawal, i-on ang **"Allow from this source"** at i-tap ulit ang Install. Libre ito, walang ads, walang account, at gumagana kahit walang internet.
+> **Tagalog:** Buksan ang link sa **Chrome** (hindi sa loob ng Facebook o Messenger), i-tap ang `PdfOkay-1.1.0.apk`, tapos **Install**. Kapag sinabi ng phone na bawal, i-on ang **"Allow from this source"** at i-tap ulit ang Install. Libre ito, walang ads, walang account, at gumagana kahit walang internet.
 
 ## Why PDF-Okay
 
 - **Really offline.** PDF-Okay has no internet permission at all. Your files never leave your phone, even if you're on data.
+- **Edit the PDF itself.** Change the PDF's own words, not just cover them. Redact a name or a number and it's really gone from the file.
 - **Sign without printing.** Draw or type your signature, put it on the page, add the date, save. Done in a minute.
 - **Forms, filled on the phone.** Type into the boxes of a PDF form. If the form has no boxes (a scanned one), type anywhere on the page.
 - **Small enough to upload.** Compress a PDF that's too big for the portal or the email, and see the size before and after.
@@ -60,18 +61,26 @@
 
 | | |
 |---|---|
-| 📖 **Read PDF** | Zoom, go to a page, search for a word, and copy the text of a page. Opens password-protected PDFs when you type the password. |
+| 📖 **Read PDF** | Zoom, go to a page, and search with every match highlighted on the page. Press and drag to select text and copy it. See the PDF's sticky-note comments. **Sepia** or **Night** colours, and **Print**. Opens password-protected PDFs when you type the password. |
+| 🔊 **Read aloud** | The phone reads the PDF to you, page by page, with the part being read highlighted. Pause, skip, speed 0.75× to 2×, Filipino or English. Works in reading mode, on text you select, and on text copied from a photo. |
+| ✏️ **Edit a PDF** | Change the PDF's own text (a paragraph, a line or a word): the old words are removed, not just covered. Add text, highlight, underline, draw, shapes, sticky notes, stamps, pictures, signatures and the date, with undo and redo. |
+| ⬛ **Redact** | Black out names, numbers or anything secret. What's under the box (text, shapes, comments) is erased from the file. **Find and redact** boxes every place a word appears, and the file's author and title can be erased too. |
 | 🗂️ **Pages, bookmarks, contents** | Thumbnails of every page, your own bookmarks, and the PDF's table of contents to jump to a chapter. |
 | 🌙 **Reading mode** | Full screen with **Normal**, **Sepia** or **Night** (Gabi), and **Text only** to read the words bigger. |
 | ✍️ **Fill forms** | Type into a PDF form's text boxes, checkboxes and choices. No boxes? Type anywhere on the page. |
 | 🖊️ **Sign** | Draw or type your signature (saved for next time), place it, resize it, and add today's date or a ✓. |
 | 🔏 **Digital ID** | Make your own Digital ID or import a **.p12 / .pfx**, sign a PDF with it, and **verify** a signed PDF: is the signature valid, and was anything changed after signing? |
-| 📑 **Organize pages** | Rotate, delete, move or crop pages, with undo. Saves a new copy. |
+| 📑 **Organize pages** | Rotate, delete, move or crop pages, and add blank pages, pages from another PDF or photos, with undo. Saves a new copy. |
+| 🔄 **Convert** | Turn a PDF into pictures (JPG, 150 or 300 DPI) or into text (.txt). |
+| 💧 **Watermark** | CONFIDENTIAL, KOPYA, DRAFT, SAMPLE or your own words, in the colour, size and direction you choose, or your own logo. With a preview. |
+| 🔢 **Page numbers** | "Pahina 1 ng 10", "Page 1 of 10", "1 / 10" or "1", in six places, with an extra line like a title. |
+| 📌 **Flatten** | Make form answers, marks and comments part of the page, so they can't be changed. |
 | 🗜️ **Compress** | Three levels (A little, Medium, Strong), with the size before and after. |
 | ➕ **Merge** | Join several PDFs into one, in the order you choose. |
 | ✂️ **Split** | Pick the pages you need (like `1-3, 5`), cut every N pages, or one file per page. |
 | 🔒 **Password** | Lock a PDF with a password (AES-256), or remove it when you know it. |
-| 📷 **Photos to PDF** | Take photos of papers (ID, requirements, receipts) or pick from the gallery. One page per photo. |
+| 📷 **Photos to PDF** | Take photos of papers (ID, requirements, receipts) or pick from the gallery. One page per photo, searchable if you want. |
+| 🔎 **Make searchable (OCR)** | Add hidden text to a scanned PDF, so you can search and copy its words. Works offline. |
 | 📝 **Word (.docx)** | Open, edit and format paragraphs, make a new document, save as .docx or turn it into a PDF. |
 | 📊 **Excel (.xlsx)** | Edit cells on every sheet, add rows and columns, with SUM, AVERAGE, MIN, MAX, COUNT and + − × ÷. Save as .xlsx or turn it into a PDF. |
 | 📽️ **PowerPoint (.pptx)** | Open the slides and turn them into a PDF. |
@@ -88,7 +97,7 @@ Old **.doc, .xls and .ppt** files. Save them as **.docx, .xlsx or .pptx** first 
 
 ### On a phone
 
-1. **Open this page in Chrome** (not inside Facebook or Messenger). Open the [latest release](https://github.com/PrinceSanguan/PDF-OKAY/releases/latest) and tap **PdfOkay-1.0.0.apk** under **Assets**.
+1. **Open this page in Chrome** (not inside Facebook or Messenger). Open the [latest release](https://github.com/PrinceSanguan/PDF-OKAY/releases/latest) and tap **PdfOkay-1.1.0.apk** under **Assets**.
 2. **Open the file** when it finishes downloading. If Android asks, allow Chrome to **install unknown apps**. Every app installed from outside the Play Store needs this once.
 3. If **Google Play Protect** shows a warning, tap **More details → Install anyway**.
 4. **Open PDF-Okay.** A thank-you card shows the first time only. Then tap **Buksan ang file** (Open a file) and pick a PDF, Word, Excel or PowerPoint file.
@@ -101,7 +110,7 @@ Old **.doc, .xls and .ppt** files. Save them as **.docx, .xlsx or .pptx** first 
 | ✅ **Android 8.0 or newer** | Phones and tablets |
 | ❌ **Not on** | iPhone, iPad, or Android 7 and older |
 | 📶 **Internet** | Not needed, not used. The app has no internet permission |
-| 💾 **Space** | About 27 MB to download, plus your files |
+| 💾 **Space** | About 28 MB to download, plus your files |
 
 ## Privacy
 
@@ -119,13 +128,15 @@ No camera, location, contacts or internet permission. Photos are taken with your
 <details>
 <summary><b>Is it free?</b></summary>
 <br>
-Yes. No ads, no subscription, no account, nothing to buy, no watermark. If it helps you and you'd like to give back, tap <b>♥ SUPPORT PDF-OKAY</b> on Home. Any amount is appreciated, and nothing changes if you don't.
+Yes. No ads, no subscription, no account, nothing to buy, and PDF-Okay never stamps its own mark on your files. If it helps you and you'd like to give back, tap <b>♥ SUPPORT PDF-OKAY</b> on Home. Any amount is appreciated, and nothing changes if you don't.
 </details>
 
 <details>
 <summary><b>Does it need internet?</b></summary>
 <br>
 No. PDF-Okay has no internet permission, so it can't go online even if it wanted to. Reading, signing, compressing, Word, Excel and copying text all work in airplane mode.
+<br><br>
+<b>Read aloud</b> uses your phone's own text-to-speech voice. If the Filipino voice isn't on your phone yet, PDF-Okay opens your phone's voice settings so you can download it there; PDF-Okay itself stays offline.
 </details>
 
 <details>
@@ -213,7 +224,7 @@ Send a message and say what you have in mind:
 
 PDF-Okay is free to download and use. Its source code is not public.
 
-It is built with open-source libraries, used unmodified: Jetpack Compose, AndroidX (Room and Navigation included), Material Icons, Kotlin coroutines and serialization, and PdfBox-Android, under the Apache License 2.0; Bouncy Castle, under the Bouncy Castle (MIT) licence; and the Oswald and Inter fonts, under the SIL Open Font License 1.1. Copying text from pictures uses Google ML Kit text recognition, which runs on the phone, under the ML Kit Terms of Service. Some features and screens were inspired by [Artefact](https://github.com/Chethan616/Artefact) (MIT / Apache 2.0); none of its code is used.
+It is built with open-source libraries, used unmodified: Jetpack Compose, AndroidX (Room and Navigation included), Material Icons, Kotlin coroutines and serialization, and PdfBox-Android, under the Apache License 2.0; Bouncy Castle, under the Bouncy Castle (MIT) licence; and the Oswald, Inter and Liberation fonts, under the SIL Open Font License 1.1. Copying text from pictures uses Google ML Kit text recognition, which runs on the phone, under the ML Kit Terms of Service. Some features and screens were inspired by [Artefact](https://github.com/Chethan616/Artefact) (MIT / Apache 2.0); none of its code is used.
 
 Microsoft Word, Excel and PowerPoint, GCash and Messenger are trademarks of their owners. PDF-Okay is not connected to them; it only opens and saves files in these formats.
 
