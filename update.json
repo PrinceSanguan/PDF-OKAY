@@ -1,0 +1,23 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apk": "https://github.com/PrinceSanguan/PDF-OKAY/releases/download/v1.1.0/PdfOkay-1.1.0.apk",
+  "bytes": 28468546,
+  "sha256": "4d19ee7f993b303f2446d0dbef3f8cd6a4940eec6fda24571ac9f327ea490a29",
+  "page": "https://github.com/PrinceSanguan/PDF-OKAY/releases/tag/v1.1.0",
+  "minSdk": 26,
+  "notes": [
+    "I-edit ang PDF: palitan ang mismong text, magdagdag ng text, highlight, panulat, hugis, stamp at pirma",
+    "I-redact: burahin nang tuluyan ang lihim sa ilalim ng itim na box",
+    "Basahin nang malakas ang PDF, Filipino o English",
+    "Gawing searchable (OCR), i-convert sa JPG o text, watermark, page number, i-flatten at i-print",
+    "Ayusin ang pages: magdagdag ng blangkong page, page mula sa ibang PDF, o litrato"
+  ],
+  "notesEn": [
+    "Edit a PDF: change its own text, add text, highlights, pen, shapes, stamps and signatures",
+    "Redact: really remove secrets under a black box",
+    "Read a PDF aloud, in Filipino or English",
+    "Make searchable (OCR), convert to JPG or text, watermark, page numbers, flatten and print",
+    "Organize pages: add blank pages, pages from another PDF, or photos"
+  ]
+}

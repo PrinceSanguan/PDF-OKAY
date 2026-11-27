@@ -2,9 +2,11 @@
 # The app's source, tools, local.properties and the signing key (D:\PDF-OKAY-KEYSTORE, outside
 # this folder) stay on this PC and are never pushed.
 # APKs go up as GitHub *Releases* (see release/HOW-TO-UPDATE.md), not into the repo.
+# update.json tells the app (from the in-app update on) which release is the newest.
 /*
 !/.gitignore
 !/README.md
+!/update.json
 !/docs/
 /docs/*
 !/docs/readme/
