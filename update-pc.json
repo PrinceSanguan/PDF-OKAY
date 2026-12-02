@@ -1,16 +1,18 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apk": "https://github.com/PrinceSanguan/PDF-OKAY/releases/download/pc-v1.1.1/PdfOkay-PC-Setup-1.1.1.exe",
-  "bytes": 59931007,
-  "sha256": "ab21bbf37dbfbb004d0ac343b74927d23e9b7a720332bfc6c207fede558a5ac0",
-  "page": "https://github.com/PrinceSanguan/PDF-OKAY/releases/tag/pc-v1.1.1",
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apk": "https://github.com/PrinceSanguan/PDF-OKAY/releases/download/pc-v1.1.2/PdfOkay-PC-Setup-1.1.2.exe",
+  "bytes": 59929233,
+  "sha256": "4952a18d2446847c742535e0c9f34df9523e2c08558929cc3760bde026b02884",
+  "page": "https://github.com/PrinceSanguan/PDF-OKAY/releases/tag/pc-v1.1.2",
   "minSdk": 7601,
   "notes": [
-    "Ayos sa pag-print: hindi na itim ang lumalabas na page sa papel"
+    "Hindi na napuputol ang sulat sa gilid kapag nag-print, at kasama na ang logo sa itaas",
+    "Kasya sa papel: halos buong laki na ng papel, hindi na maliit"
   ],
   "notesEn": [
-    "Printing fix: pages no longer come out solid black on paper"
+    "Printing no longer cuts the words at the edges, and the logo at the top prints too",
+    "Fit the paper: now nearly the full size of the paper, no longer small"
   ],
-  "sig": "U1DWVOu8wftCSaHZIE3db5sLw782b6e2+ZIKgovMoCGzzVq2C+RxvYwohv5TQTVmmn2omNcECeUr2qwa3cYtiorpILbnU2TKCHT06hXsphXIMNC9iUu/vou5N0H22VjaghOJ8LrettZBSRDPMh5aGlljnzae7lOVKDms8DIuj79eTkJREHB6Z1RK9Fad4HI0D2Z5zaBs7Oveo2ACbYfj9MVYCec74q+0YCezR5juB2gRdJ5RYMvjzzqOUPYPJQmU/68j3PFXlZFjZ0tqpMEnJrZPcA86NJnqO+2bN22kV6HMCMc6FyNm+Xwkt5UG9k4ErIsUNxfULGfo+2BfgitNFvIOykR2kjfCDZz9EL/zUSr5pVmzRAY/G/CMsGdkA/p0PzG5Z5SEGerBLuxmUhsbNsBhyb1PRpPJpnwEihO1EStHcwsD9cFbgkp/39RnUH7mu0LToaBYX6/n5w1IspMjKb9bw7cwVtoK57+glkh2FfVEl9+M93srHwIwrU2eMCZz"
+  "sig": "AS+8NPwa1+rirUMQfm15jHKDwQ9MPHk03Qz8u5bW770WrPkcoDmoyCsQcu6zrzBKQaUBcj0Jb2qNZZ1FjQijFJij84S0sgG1hb+mdUDP2CEyv1FQkZneJgHPctWlisoIBWfLOWe8bRYItD/P8mnN9W+BGMagGjFjWzN04XBSTYGNDHCBSrbfTA1csY+Y3c5CqmVTOnqAyyE6OEPS9fyF9Hadcx/UnfrgieOyGDqW9YJKJcLZ8+3GwfKv0thlym4acEV7U8ItfLZKfXKI/fHo7QtRPi0GyhsxyZajjDnHjGw1nAYb5V3e07xE8wKbLLEBNJyiur2kAKKYAtkEOkHNjx2jwaiGWkVhpX0b6VPto21pxPBIhyXiyuVRaiWKgeRXkCnGYY3ZhZBQU5WD2JG/8ws1YAR12T0A2PEpvORKGruxY/WTdP3uLQYLtNxDJSHz5qtp01cYKA2Gcil8xdjV17Juuk3u/YNdkJr1CHFanlXuhiy5XSftg0FUkeYSwuVC"
 }
