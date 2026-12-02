@@ -1,0 +1,26 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apk": "https://github.com/PrinceSanguan/PDF-OKAY/releases/download/pc-v1.1.0/PdfOkay-PC-Setup-1.1.0.exe",
+  "bytes": 59932598,
+  "sha256": "98a5a001aba265a5884a4b685518f7bd0c5ac10829e1e3b38c5bffdd58550063",
+  "page": "https://github.com/PrinceSanguan/PDF-OKAY/releases/tag/pc-v1.1.0",
+  "minSdk": 7601,
+  "notes": [
+    "Pag-print sa Long (8.5×13), at laki: kasya, aktwal (100%) o hal. 90% / 80%",
+    "Hatiin: preview ng pages, at maraming range nang sabay (1-3, 4-7, 8-10)",
+    "Digital na pirma na kita sa page (gaya ng Adobe), at maraming PDF nang sabay",
+    "I-save o kopyahin ang page bilang larawan, at zoom sa mga larawan",
+    "Mas malinaw na view, tools habang nakabukas ang PDF, doblehin, pirma mula sa litrato, larawan sa Word",
+    "Ikumpara ang 2 PDF: kaya na ang mahahabang dokumento na maraming binago"
+  ],
+  "notesEn": [
+    "Print on Long (8.5×13), and size: fit, actual (100%) or e.g. 90% / 80%",
+    "Split: page preview, and many ranges at once (1-3, 4-7, 8-10)",
+    "Digital signature that shows on the page (like Adobe), and many PDFs at once",
+    "Save or copy a page as a picture, and zoom in on pictures",
+    "Sharper view, tools while a PDF is open, duplicate, signature from a photo, pictures in Word",
+    "Compare 2 PDFs: long documents with many changes now work"
+  ],
+  "sig": "iSdD202MQHnXinGau37SopLkjv7bwI0JamMw/sWYAvqVlx0XQRrG4J6FzMDd6sh7CrG8HK/XP84iktocNtJZ9bpZEl7MxBQ659whVYwgCuEwSbpfOfat48DR0Rb+9BpnUz4YidnJeDlgtNm+tvzwtyhFqD7FTaHiOSnT1KK++P6rshKi8sRCiQ7GuZXCLHykyQoQ0MpsyZOhH3FcSCM+qwRZGtaz58b09zttmuV0cYYg7AlS5/X6+OHidlhvcGy6EwwGPur73nf4432pLYxMnTBjzSVz++koNkA3tgbcwpCa2wrwqcTNhnuT+p8Qc6Nf1PDTg7sJFcqb0OAjLqn7JOzTSVdUlLZOLjk4ZBm/JuXElGBCfK1dnyt5r74MOB39PNteVAx8/3NxdIc4ekQ/+dQnoSl/lSFMy75PjdECz90/njg2KqydOKNSgnFSdlvBY/LTIJxUzX3wLnKrLektAcpdojbzAtFDTJm0ftJL9sx6Aj5DwE03Ilq2sJkortvW"
+}
